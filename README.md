@@ -20,7 +20,7 @@ Welcome to my GitHub profile!
 
 ## 🚀 Featured Projects
 
-- **NearCart – Kirana Connect:** Hyperlocal grocery shopping and delivery platform.
+- **NearCart – Kirana Connect:(https://github.com/aaryaagrawal542-lab/BGI-Hackathon-Repo-main-1)** Hyperlocal grocery shopping and delivery platform.
 - **Kerala Tourism:** Smart travel planning platform – Smart India Hackathon 2025.
 - **College Admission Eligibility System:** Student admission eligibility management using Python.
 
