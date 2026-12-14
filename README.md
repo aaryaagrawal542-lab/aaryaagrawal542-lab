@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Aarya Agrawal 👋
 
-<!--
-**aaryaagrawal542-lab/aaryaagrawal542-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Computer Science Engineering Student
+
+💻 Interested in Software Development and Web Development
+
+🚀 Learning new technologies and building practical projects.
+
+## 🛠️ Technical Skills
+
+- **Languages:** Python, Java, JavaScript
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Backend:** Node.js, Express.js
+- **Database:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
+
+## 🚀 Featured Projects
+
+- **NearCart – Kirana Connect:** Hyperlocal grocery shopping and delivery platform.
+- **Kerala Tourism:** Smart travel planning platform – Smart India Hackathon 2025.
+- **College Admission Eligibility System:** Student admission eligibility management using Python.
+
+## 🏆 Hackathons
+
+- Smart India Hackathon 2025
+- BGI Hackathon 2026
+
+## 📫 Connect With Me
+
+- GitHub: [My GitHub Profile](https://github.com/aaryaagrawal542-lab)
+- LinkedIn: [https://www.linkedin.com/in/aarya-agrawal-107848404/]
+
+
